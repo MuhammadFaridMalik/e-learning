@@ -86,3 +86,14 @@ body {
         transform: translateX(0);
     }
 }
+
+.guest-body {
+    background: linear-gradient(135deg, #101828 0%, #1e3a8a 100%);
+}
+
+.guest-card {
+    background: #fff;
+    border-radius: 0.75rem;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}

@@ -2,7 +2,8 @@
     <div class="sidebar-inner">
         <ul class="nav flex-column">
             <li class="nav-item">
-                <a class="nav-link {{ request()->is('dashboard') ? 'active' : '' }}" href="{{ url('/dashboard') }}">
+                <a class="nav-link {{ request()->routeIs('*.dashboard') ? 'active' : '' }}"
+                   href="{{ route(auth()->user()->dashboardRouteName()) }}">
                     <i class="bi bi-speedometer2"></i>
                     <span>Dashboard</span>
                 </a>
